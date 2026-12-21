@@ -3,6 +3,10 @@ import { ArrowRight, ShieldCheck, Terminal, Lock, Globe } from 'lucide-react';
 import { ROADMAP_STAGES, TOTAL_LESSONS } from '../data/curriculum';
 import { SECURITY_TOOLS, SETUP_CHECKLIST } from '../data/tools';
 import { LabId, UserProgress, ViewId } from '../types';
+import heroSecurityBlueprint from '../assets/images/hero_security_blueprint_1797846781122.jpg';
+import labNetworkRecon from '../assets/images/lab_network_recon_1797846782053.jpg';
+import labWebArchitecture from '../assets/images/lab_web_architecture_1797846782462.jpg';
+import labCryptoHardware from '../assets/images/lab_crypto_hardware_1797846783244.jpg';
 
 interface OverviewViewProps {
   progress: UserProgress;
@@ -11,7 +15,7 @@ interface OverviewViewProps {
   onOpenLab: (labId: LabId) => void;
 }
 
-const HERO_IMG = '/src/assets/images/hero_security_blueprint_1797846781122.jpg';
+const HERO_IMG = heroSecurityBlueprint;
 
 const FEATURED_LABS: {
   id: LabId;
@@ -26,7 +30,7 @@ const FEATURED_LABS: {
     kicker: '네트워크 · 리눅스',
     title: '정찰 및 포트 스캔 터미널',
     desc: '격리된 가상 파일 시스템에서 숨김 파일 점검, 로그 필터링, Nmap 서비스 스캔 흐름을 직접 실습합니다.',
-    image: '/src/assets/images/lab_network_recon_1797846782053.jpg',
+    image: labNetworkRecon,
     fallbackIcon: 'terminal',
   },
   {
@@ -34,7 +38,7 @@ const FEATURED_LABS: {
     kicker: '웹 보안 · OWASP',
     title: 'SQL 인젝션 공격 및 방어 랩',
     desc: '문자열 연결 쿼리가 왜 위험한지 직접 확인하고 Prepared Statement로 전환해 차단 결과를 비교합니다.',
-    image: '/src/assets/images/lab_web_architecture_1797846782462.jpg',
+    image: labWebArchitecture,
     fallbackIcon: 'globe',
   },
   {
@@ -42,7 +46,7 @@ const FEATURED_LABS: {
     kicker: '암호 · 인증 보안',
     title: '패스워드 엔트로피와 해시 분석',
     desc: '브라우저 내 Web Crypto API로 SHA-256 해시와 솔트를 생성하고 공격 시나리오별 해독 시간을 계산합니다.',
-    image: '/src/assets/images/lab_crypto_hardware_1797846783244.jpg',
+    image: labCryptoHardware,
     fallbackIcon: 'lock',
   },
 ];
