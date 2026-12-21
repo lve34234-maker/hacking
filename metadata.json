@@ -1,0 +1,6 @@
+{
+  "name": "시큐어패스 - 윤리적 해킹 학습 아카데미",
+  "description": "입문부터 방어 및 보고서 작성까지, 해킹에 필요한 필수 기초·도구·원리와 안전한 브라우저 실습 랩을 단계별로 제공하는 윤리적 해킹 학습 플랫폼입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
